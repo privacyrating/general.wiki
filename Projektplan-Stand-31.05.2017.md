@@ -5,7 +5,7 @@
 * Webservice in Bearbeitung.
 * Wiki füllen.
 
-07. Juni:
+7. Juni:
 
 * Clustering Bewertung.
 * RESTful fertigstellen.
@@ -26,7 +26,7 @@
 * Umsetzung der Vorschläge von Frau Serna.
 * Verteilung von Aufgaben für die Klausurphase.
 
-05. Juli – 14.August:
+5. Juli – 14.August:
 
 * Klausurphase
 
