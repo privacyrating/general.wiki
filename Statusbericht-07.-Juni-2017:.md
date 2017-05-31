@@ -27,15 +27,15 @@
 * Wiki füllen:
 * * App Beschreibung und Projektpläne hochgeladen.
 
-Projektdauer:
+### Projektdauer:
 Bis zum 21.06 die Fertigstellung der App und Frau Dr. Serna vorstellen.
 
-Projektkosten:
+### Projektkosten:
 20 Stunden * 5 (Personen) * 3 (Wochen) = 300 Stunden
 
-Projektrisiken:
+### Projektrisiken:
 Ggfs. Wissen aneignen.
 Frameworks sind schlecht Dokumentiert.
 
-Offene Punkte:
+### Offene Punkte:
 
