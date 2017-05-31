@@ -4,6 +4,7 @@
 * Clustering von Daten vom Datenbankinhalt.
 * Webservice in Bearbeitung.
 * Wiki füllen.
+* App Design optimieren.
 
 7. Juni:
 
