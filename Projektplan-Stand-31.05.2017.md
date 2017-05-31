@@ -1,4 +1,5 @@
 31. Mai:
+
 Verbindung App zu Server.
 Clustering von Daten vom Datenbankinhalt.
 Webservice in Bearbeitung.
