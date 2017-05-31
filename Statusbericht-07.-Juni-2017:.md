@@ -1,11 +1,11 @@
 ### Projektziele:
 **Umfang: **
 * App Design optimieren:
-** Es wurde weiter an der App gearbeitet. Die Reiter About und Compare implementiert und mit Dummy Daten gefüllt. 
-** Bis zum nächsten Termin: Feedback von Dr. Serna implementieren.
-Webservice in Bearbeitung:
--	Homepage bereitstellen und Verbindung zur Datenbank ist aufgebaut.
--	Bis zum nächsten Termin: Antworten auf REST Anfragen erhalten.
+* * Es wurde weiter an der App gearbeitet. Die Reiter About und Compare implementiert und mit Dummy Daten gefüllt. 
+* * Bis zum nächsten Termin: Feedback von Dr. Serna implementieren.
+* Webservice in Bearbeitung:
+ * Homepage bereitstellen und Verbindung zur Datenbank ist aufgebaut.
+ * Bis zum nächsten Termin: Antworten auf REST Anfragen erhalten.
 Clustering von Daten vom Datenbankinhalt:
 -	Clustering der Daten aus der Datenbank mit akzeptablem Ergebnis.
 -	Bis zum nächsten Termin: Entwicklung einer Bewertungsseite, um das Clustering zu Bewerten. Analyse der Berechtigungen in den Clustern
