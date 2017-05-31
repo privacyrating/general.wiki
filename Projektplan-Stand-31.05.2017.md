@@ -5,7 +5,7 @@
 * Webservice in Bearbeitung.
 * Wiki füllen.
 
-17. Juni:
+7. Juni:
 
 * Clustering Bewertung.
 * RESTful fertigstellen.
