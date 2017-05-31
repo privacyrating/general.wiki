@@ -1,8 +1,8 @@
 ### Projektziele:
 **Umfang: **
 * App Design optimieren:
--	* Es wurde weiter an der App gearbeitet. Die Reiter About und Compare implementiert und mit Dummy Daten gefüllt. 
--	* Bis zum nächsten Termin: Feedback von Dr. Serna implementieren.
+-	Es wurde weiter an der App gearbeitet. Die Reiter About und Compare implementiert und mit Dummy Daten gefüllt. 
+-	Bis zum nächsten Termin: Feedback von Dr. Serna implementieren.
 Webservice in Bearbeitung:
 -	Homepage bereitstellen und Verbindung zur Datenbank ist aufgebaut.
 -	Bis zum nächsten Termin: Antworten auf REST Anfragen erhalten.
