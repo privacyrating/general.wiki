@@ -1,5 +1,5 @@
-# Projektziele:
-## Umfang: 
+### Projektziele:
+**Umfang: **
 App Design optimieren:
 -	Es wurde weiter an der App gearbeitet. Die Reiter About und Compare implementiert und mit Dummy Daten gefüllt. 
 -	Bis zum nächsten Termin: Feedback von Dr. Serna implementieren.
