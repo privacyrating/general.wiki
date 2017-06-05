@@ -25,7 +25,7 @@
 * Verbindung App zu Server:
 * * 
 * Wiki füllen:
-* * App Beschreibung und Projektpläne hochgeladen.
+* * .
 
 ### Projektdauer:
 Bis zum 21.06 die Fertigstellung der App und Frau Dr. Serna vorstellen.
