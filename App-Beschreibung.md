@@ -11,11 +11,11 @@ Dabei wird darauf geachtet, welche Berechtigungen die App für die Installation 
 * Seite 3:
 Beim auswählen einer App werden anschließend alle Informationen aufgelistet (Berechtigungen, Beschreibung der App, Kosten, Link zum Playstore, ...), außerdem ist es möglich, die App zu markieren und mit einer anderen App zu vergleichen.
 
-**Reiter search:**
+**Reiter search:** <br/>
 Hier kann man nach Apps suchen und beim Klick darauf, landet man auf Seite 3 von categorie.
 
-**Reiter compare:**
+**Reiter compare:** <br/>
 Hier lassen sich zwei Apps miteinander vergleichen, in dem man diese aus Reiter "categorie" oder "search" markiert.
 
-**Reiter about:**
+**Reiter about:** <br/>
 Infos
