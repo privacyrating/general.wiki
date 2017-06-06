@@ -12,5 +12,5 @@ Viktor K. <br/>
 
 ***
  
-Aufgabe der Studenten:
+Aufgabe der Studenten: <br/>
 Erstellung einer Android Applikation, welche die Daten aus dem Android PlayStore bezieht und weiterverarbeitet. Hauptaufgabe hierbei ist, die Apps nach den verlangten Berechtigungen zu sortieren und zu bewerten.
