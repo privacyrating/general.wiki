@@ -27,19 +27,19 @@ Mitte Juni bis Mitte August:
 08.09.17
 * Abgabe + Präsentation
  
-
  
-**Gespräch mit Frau Dr. Serna:**
+ 
+### Gespräch mit Frau Dr. Serna:
 
 Simon wird das Gespräch führen und Rodion wird der Protokollant sein.
  
-### Ablauf:
+**Ablauf:**
 * Begrüßung.
 * Aktueller Stand der Dinge
 * Fragen stellen
 * Wünsche vom Kunden?
 * Verabschiedung
  
-### Fragen:
+**Fragen:**
 * Ihre Meinung zu unserem Layout-Design?
 * Ggfs. WebCrawler fragen?
