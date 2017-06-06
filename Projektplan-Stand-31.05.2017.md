@@ -29,7 +29,7 @@
 
 5. Juli – 14.August:
 
-* Klausurphase
+* Klausurphase.
 
 16. August:
 
