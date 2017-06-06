@@ -23,9 +23,8 @@
 * Clustering von Daten vom Datenbankinhalt:
     * Ein zu großer Cluster. Der Rest der Cluster scheint eine gute Qualität zu haben.
 * Verbindung App zu Server:
-    * .
-* Wiki füllen:
-    * .
+    * Client mit Server über Http verbinden. Ein Json objekt empfangen und in eine Class "App" parsen".
+
 
 ### Projektdauer:
 Bis zum 21.06 die Fertigstellung der App und Frau Dr. Serna vorstellen.
