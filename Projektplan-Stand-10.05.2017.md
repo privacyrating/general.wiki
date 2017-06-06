@@ -25,7 +25,7 @@ Mitte Juni bis Mitte August:
 * Präsentation, Dokumentation und Bug Fixing.
  
 08.09.17
-* Abgabe + Präsentation
+* Abgabe + Präsentation.
  
  
  
@@ -35,10 +35,10 @@ Simon wird das Gespräch führen und Rodion wird der Protokollant sein.
  
 **Ablauf:**
 * Begrüßung.
-* Aktueller Stand der Dinge
-* Fragen stellen
+* Aktueller Stand der Dinge.
+* Fragen stellen (siehe Fragen weiter unten).
 * Wünsche vom Kunden?
-* Verabschiedung
+* Verabschiedung.
  
 **Fragen:**
 * Ihre Meinung zu unserem Layout-Design?
