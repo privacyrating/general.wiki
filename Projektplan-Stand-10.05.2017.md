@@ -29,7 +29,7 @@ Mitte Juni bis Mitte August:
  
  
  
-### Meeting mit Frau Dr. Serna:
+### Vorbereitung für das Meeting mit Frau Dr. Serna:
 
 Simon wird das Gespräch führen und Rodion wird der Protokollant sein.
  
