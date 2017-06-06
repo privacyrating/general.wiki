@@ -31,7 +31,8 @@
 Bis zum 21.06 die Fertigstellung der App und Frau Dr. Serna vorstellen.
 
 ### Projektkosten:
-20 Stunden * 5 (Personen) * 3 (Wochen) = 300 Stunden
+* 20 Stunden * 5 (Personen) * 3 (Wochen) = 300 Stunden
+* Budget genutzt?
 
 ### Projektrisiken:
 * Ggfs. Wissen aneignen.
