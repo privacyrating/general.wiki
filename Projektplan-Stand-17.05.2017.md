@@ -18,7 +18,7 @@
  
 31. Mai:
 * Verbindung App zu Server.
-* Clustering von Daten vom Datenbankinhalt
+* Clustering von Daten vom Datenbankinhalt.
  
 07. Juni:
 * Fertigstellung der Anwendung.
@@ -36,12 +36,12 @@ Ende Juni bis Mitte August:
  
 ### Protokoll vom Meeting mit Frau Dr. Serna vom 10. Mai 2017
  
-* Erklärung des Cluster-Algorithmus, den wir fürs finden der Kategorien benutzen
-* Feedback zum WebCrawler von Majid 
-* Kurze Erklärung zu unserem eigenen optimierten WebCrawler 
-* Vorstellung des App-Layouts 
-* Meeting in FFM am 24.05 um 10 Uhr festgehalten
+* Erklärung des Cluster-Algorithmus, den wir fürs finden der Kategorien benutzen.
+* Feedback zum WebCrawler von Majid .
+* Kurze Erklärung zu unserem eigenen optimierten WebCrawler .
+* Vorstellung des App-Layouts .
+* Meeting in FFM am 24.05 um 10 Uhr festgehalten.
  
 **Feedback von Frau Dr. Serna:**
-* Verbesserung der Compare Funktion
-* Clustering über die Permissions anwenden
+* Verbesserung der Compare Funktion.
+* Clustering über die Permissions anwenden.
