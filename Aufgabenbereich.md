@@ -1,8 +1,8 @@
-Modul: Wahlprojekt <br/>
 Semester: Sommersemester 2017 <br/>
+Modul: Wahlprojekt <br/>
+Dozent: Prof. Dr. Bodo I. <br/>
 Kunde: Dr. Jetzabel S. <br/>
 Teamname: Privacy Ranking <br/>
-Dozent: Prof. Dr. Bodo I. <br/>
 Studenten:  <br/>
 George A. (Teamlead)  <br/>
 Rodion K. (Tech Support)  <br/>
