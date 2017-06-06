@@ -23,7 +23,7 @@
 * Clustering von Daten vom Datenbankinhalt:
     * Ein zu großer Cluster. Der Rest der Cluster scheint eine gute Qualität zu haben.
 * Verbindung App zu Server:
-    * 
+    * .
 * Wiki füllen:
     * .
 
