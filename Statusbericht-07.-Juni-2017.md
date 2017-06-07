@@ -24,15 +24,13 @@
     * Ein zu großer Cluster. Der Rest der Cluster scheint eine gute Qualität zu haben.
 * Verbindung App zu Server:
     * Client mit Server über Http verbinden. Ein Json objekt empfangen und in eine Class "App" parsen".
-* Wiki füllen:
-    * .
 
 ### Projektdauer:
 Bis zum 21.06 die Fertigstellung der App und Frau Dr. Serna vorstellen.
 
 ### Projektkosten:
 * 20 Stunden * 5 (Personen) * 3 (Wochen) = 300 Stunden
-* (Budget genutzt? (5 + 5 + 19 + 5 + 3) = 37)
+* (Budget genutzt? (5 + 5 + 20 + 8) = 38)
 
 ### Projektrisiken:
 * Ggfs. Wissen aneignen.
