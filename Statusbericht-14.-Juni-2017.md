@@ -29,7 +29,7 @@
 
 ### Projektkosten:
 
-| Name   | Wochnzeit | Gesamt Zeit |
+| Name   | Wochenzeit | Gesamt Zeit |
 |:---:|:---:|:---:|
 | George |     5     |     100     |
 | Rodion |     5     |     100     |
