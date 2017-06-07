@@ -35,7 +35,7 @@
 | Rodion |     5     |     100     |
 | Simon  |     8     |     100     |
 | Robert |    20     |     100     |
-| Viktor |     0     |     100     |
+| Viktor |     6     |     100     |
 
 ### Projektrisiken:
 * Ggfs. Wissen aneignen.
