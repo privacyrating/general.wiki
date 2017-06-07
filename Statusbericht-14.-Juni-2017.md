@@ -28,7 +28,7 @@
 ### Projektdauer:
 
 ### Projektkosten:
-Gesamt plus einzeln
+
 | Name  | Gesamt Zeit | Wochenzeit  | <br/>
 | George | ------------- | First Header  | <br/>
 | Rodion | Content Cell  | First Header  | <br/>
