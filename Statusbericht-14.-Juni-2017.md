@@ -29,12 +29,12 @@
 
 ### Projektkosten:
 
-| Name   | Wochnzeit | Gesamt Zeit | <br/>
+| Name   | Wochnzeit | Gesamt Zeit |
 |:---:|:---:|:---:|
-| George |     5     |     100     | <br/>
-| Rodion |     5     |     100     | <br/>
-| Simon  |     8     |     100     | <br/>
-| Robert |    20     |     100     | <br/>
+| George |     5     |     100     |
+| Rodion |     5     |     100     |
+| Simon  |     8     |     100     |
+| Robert |    20     |     100     |
 | Viktor |     0     |     100     |
 
 ### Projektrisiken:
