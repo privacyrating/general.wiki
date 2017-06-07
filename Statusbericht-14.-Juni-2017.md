@@ -29,12 +29,12 @@
 
 ### Projektkosten:
 
-| Name  | Gesamt Zeit | Wochenzeit  | <br/>
-| George | ------------- | First Header  | <br/>
-| Rodion | Content Cell  | First Header  | <br/>
-| Simon | Content Cell  | First Header  | <br/>
-| Robert | Content Cell  | First Header  | <br/>
-| Viktor | Content Cell  | First Header  |
+| Name   | Wochnzeit | Gesamt Zeit | <br/>
+| George |     5     |     100     | <br/>
+| Rodion |     5     |     100     | <br/>
+| Simon  |     8     |     100     | <br/>
+| Robert |    20     |     100     | <br/>
+| Viktor |     0     |     100     |
 
 ### Projektrisiken:
 * Ggfs. Wissen aneignen.
