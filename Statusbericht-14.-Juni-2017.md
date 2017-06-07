@@ -29,11 +29,11 @@
 
 ### Projektkosten:
 Gesamt plus einzeln
-| Name  | Gesamt Zeit | Wochenzeit  |
-| George | ------------- | First Header  |
-| Rodion | Content Cell  | First Header  |
-| Simon | Content Cell  | First Header  |
-| Robert | Content Cell  | First Header  |
+| Name  | Gesamt Zeit | Wochenzeit  | <br/>
+| George | ------------- | First Header  | <br/>
+| Rodion | Content Cell  | First Header  | <br/>
+| Simon | Content Cell  | First Header  | <br/>
+| Robert | Content Cell  | First Header  | <br/>
 | Viktor | Content Cell  | First Header  |
 
 ### Projektrisiken:
