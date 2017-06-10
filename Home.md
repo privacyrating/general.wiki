@@ -9,6 +9,7 @@
 
 **Statusberichte:**
 * [Statusbericht 07. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-07.-Juni-2017)
+* [Statusbericht 14. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-14.-Juni-2017)
 
 **App:**
 * [Aufgabenbereich](https://github.com/privacyrating/general/wiki/Aufgabenbereich)
