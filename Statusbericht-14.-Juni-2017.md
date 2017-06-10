@@ -13,9 +13,6 @@
     * Entwicklung einer Bewertungsseite, um das Clustering zu Bewerten. Analyse der Berechtigungen in den Clustern.
     * Erfüllt: Seite steht. Berechtigungen analysiert und bewertet.
     * Bis zum nächsten Termin: Serna anschreiben und überlegen.
-* Verbindung App zu Server:
-    * Verbindung zu Server hergestellt und Daten abgerufen.
-    * Bis zum nächsten Termin: Die Daten umpacken. Aus JSON Daten, Java Klassen machen.
 * Wiki/Dokumentation:
     * Inhaltsverzeichnis, App Beschreibung, Projektpläne und Statusberichte hochgeladen.
     * Erfüllt: Alles erfüllt.
@@ -31,11 +28,11 @@
 
 | Name   | Wochenzeit | Gesamt Zeit |
 |:---:|:---:|:---:|
-| George |     5     |     100     |
-| Rodion |     5     |     100     |
-| Simon  |     8     |     100     |
-| Robert |    20     |     100     |
-| Viktor |     6     |     100     |
+| George |     0     |     100     |
+| Rodion |     0     |     100     |
+| Simon  |     0     |     100     |
+| Robert |     0     |     100     |
+| Viktor |     0     |     100     |
 
 ### Projektrisiken:
 * Ggfs. Wissen aneignen.
