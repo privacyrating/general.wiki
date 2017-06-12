@@ -2,7 +2,7 @@
 **Umfang:**
 * App Design optimieren:
     * Es wurde weiter an der App gearbeitet. Die Reiter About und Compare implementiert und mit Dummy Daten gefüllt. 
-    * Bis zum nächsten Termin: Feedback von Dr. Serna implementieren.
+    * Bis zum nächsten Termin: Erster Versuch den Farbverlauf zu implementieren. App
 * Webservice in Bearbeitung:
     * Homepage bereitstellen und Verbindung zur Datenbank ist aufgebaut.
     * Erfüllt: Erhalte Anfragen und schicke Antworten. reroot funktioniert.
