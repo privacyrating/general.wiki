@@ -2,7 +2,8 @@
 **Umfang:**
 * App Design optimieren:
     * Es wurde weiter an der App gearbeitet. Die Reiter About und Compare implementiert und mit Dummy Daten gefüllt. 
-    * Bis zum nächsten Termin: Erster Versuch den Farbverlauf zu implementieren. App
+    * Bis zum nächsten Termin: Erster Versuch den Farbverlauf zu implementieren. App mit Daten aus dem Server gefüllt.
+    * Erfüllt: App ist mit den Daten aus dem Server gefüllt.
 * Webservice in Bearbeitung:
     * Homepage bereitstellen und Verbindung zur Datenbank ist aufgebaut.
     * Erfüllt: Erhalte Anfragen und schicke Antworten. reroot funktioniert.
@@ -29,10 +30,10 @@
 
 | Name   | Wochenzeit | Gesamt Zeit |
 |:---:|:---:|:---:|
-| George |     0     |  73h 07min  |
-| Rodion |     0     |  71h 16min           |
+| George |   20:42   |  93h 49min  |
+| Rodion |   15:00   |  87h 00in   |
 | Simon  |     0     |  72h  0min  |
-| Robert |     0     | 133h 12min  |
+| Robert |   08:19   | 141h 31min  |
 | Viktor |     0     |  63h 15min  |
 
 ### Projektrisiken:
