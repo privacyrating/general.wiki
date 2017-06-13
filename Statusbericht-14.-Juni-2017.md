@@ -30,7 +30,7 @@
 | Name   | Wochenzeit | Gesamt Zeit |
 |:---:|:---:|:---:|
 | George |     0     |  73h 07min  |
-| Rodion |     0     |             |
+| Rodion |     0     |  71h 16min           |
 | Simon  |     0     |  72h  0min  |
 | Robert |     0     | 133h 12min  |
 | Viktor |     0     |  63h 15min  |
