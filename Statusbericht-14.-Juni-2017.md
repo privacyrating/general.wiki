@@ -32,7 +32,7 @@
 |:---:|:---:|:---:|
 | George |   20:42   |  93h 49min  |
 | Rodion |   15:00   |  87h 00in   |
-| Simon  |     0     |  72h  0min  |
+| Simon  |   11:20   |  72h  0min  |
 | Robert |   08:19   | 141h 31min  |
 | Viktor |     0     |  63h 15min  |
 
