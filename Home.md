@@ -15,3 +15,6 @@
 * [Aufgabenbereich](https://github.com/privacyrating/general/wiki/Aufgabenbereich)
 * [App-Beschreibung](https://github.com/privacyrating/general/wiki/App-Beschreibung)
 * [Datenbank](https://github.com/privacyrating/general/wiki/Datenbank)
+
+**Dokumentation und Logbuch:**
+* [Log](https://github.com/privacyrating/general/wiki/Log)
