@@ -8,7 +8,7 @@
     * Homepage bereitstellen und Verbindung zur Datenbank ist aufgebaut.
     * Erfüllt: Erhalte Anfragen und schicke Antworten. rerouting funktioniert.
     * Bis zum nächsten Termin: zusätzlich gebrauchte Anfragen hinzufügen.
-    * Anfragen funktionieren.
+    * Erfüllt: Anfragen funktionieren.
 * Logbuch:
     * Bis zum nächsten Termin: Bisher aufgetretene Entscheidungen in Logbuch eintragen.
     * Erfüllt: Einträge über Clustering, Scrapper, Webservice.
@@ -16,7 +16,7 @@
     * Entwicklung einer Bewertungsseite, um das Clustering zu Bewerten. Analyse der Berechtigungen in den Clustern.
     * Erfüllt: Seite steht. Berechtigungen analysiert und bewertet.
     * Bis zum nächsten Termin: Serna anschreiben und überlegen.
-    * Anschreiben fertig gestellt.
+    * Erfüllt: Anschreiben fertig gestellt.
 * Wiki/Dokumentation:
     * Inhaltsverzeichnis, App Beschreibung, Projektpläne und Statusberichte hochgeladen.
     * Erfüllt: Alles erfüllt.
