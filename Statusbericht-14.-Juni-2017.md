@@ -6,7 +6,7 @@
     * Erfüllt: App ist mit den Daten aus dem Server gefüllt.
 * Webservice in Bearbeitung:
     * Homepage bereitstellen und Verbindung zur Datenbank ist aufgebaut.
-    * Erfüllt: Erhalte Anfragen und schicke Antworten. reroot funktioniert.
+    * Erfüllt: Erhalte Anfragen und schicke Antworten. rerouting funktioniert.
     * Bis zum nächsten Termin: zusätzlich gebrauchte Anfragen hinzufügen.
     * Anfragen funktionieren.
 * Logbuch:
