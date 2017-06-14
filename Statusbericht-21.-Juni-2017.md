@@ -1,30 +1,30 @@
 ### Projektziele:
 **Umfang:**
 * App Design optimieren:
-    * Was vorgenommen wird: App mit weiteren Funktionen erweitern.
+    * Ziel: App mit weiteren Funktionen erweitern.
     * Erfüllt: 
     * Bis zum nächsten Termin: 
 * Webservice in Bearbeitung:
-    * Was vorgenommen wird: App mit weiteren Funktionen erweitern.
+    * Ziel: 
     * Erfüllt: 
     * Bis zum nächsten Termin: 
 * Logbuch:
-    * Was vorgenommen wird: App mit weiteren Funktionen erweitern.
+    * Ziel: 
     * Erfüllt: 
     * Bis zum nächsten Termin: 
 * Clustering von Daten vom Datenbankinhalt:
-    * Was vorgenommen wird: App mit weiteren Funktionen erweitern.
+    * Ziel: 
     * Erfüllt: 
     * Bis zum nächsten Termin: 
 * Wiki/Dokumentation:
-    * Was vorgenommen wird: App mit weiteren Funktionen erweitern.
+    * Ziel
     * Erfüllt: 
     * Bis zum nächsten Termin: 
 
 **Qualität:**
 
 ### Projektdauer:
-    * Bis zum 21.06 die Fertigstellung der App und Frau Dr. Serna vorstellen.
+Bis zum 21.06 die Fertigstellung der App und Frau Dr. Serna vorstellen.
 
 ### Projektkosten:
 
