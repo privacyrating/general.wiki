@@ -10,8 +10,8 @@
     * Bis zum nächsten Termin: zusätzlich gebrauchte Anfragen hinzufügen.
     * Anfragen funktionieren.
 * Logbuch:
-    * bisher aufgetretene Entscheidungen in Logbuch eintragen.
-    * Einträge über Clustering, Scrapper, Webservice.
+    * Bis zum nächsten Termin: Bisher aufgetretene Entscheidungen in Logbuch eintragen.
+    * Erfüllt: Einträge über Clustering, Scrapper, Webservice.
 * Clustering von Daten vom Datenbankinhalt:
     * Entwicklung einer Bewertungsseite, um das Clustering zu Bewerten. Analyse der Berechtigungen in den Clustern.
     * Erfüllt: Seite steht. Berechtigungen analysiert und bewertet.
@@ -20,7 +20,8 @@
 * Wiki/Dokumentation:
     * Inhaltsverzeichnis, App Beschreibung, Projektpläne und Statusberichte hochgeladen.
     * Erfüllt: Alles erfüllt.
-    * Bis zum nächsten Termin: 
+    * Bis zum nächsten Termin: Webservice mit Hilfe vom Swagger dokumentieren.
+    * Erfüllt: Webservice mit Hilfe vom Swagger dokumentiert.
 
 **Qualität:**
 
@@ -32,9 +33,9 @@
 |:---:|:---:|:---:|
 | George |   20:42   |  93h 49min  |
 | Rodion |   15:00   |  87h 00in   |
-| Simon  |   11:20   |  72h  0min  |
+| Simon  |   11:20   |  83h 20min  |
 | Robert |   08:19   | 141h 31min  |
-| Viktor |     0     |  63h 15min  |
+| Viktor |   03:20   |  66h 35min  |
 
 ### Projektrisiken:
 * Ggfs. Wissen aneignen.
