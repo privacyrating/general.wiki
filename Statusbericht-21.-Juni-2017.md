@@ -6,12 +6,12 @@
     * Bis zum nächsten Termin: 
 * Webservice in Bearbeitung:
     * Ziel: Webservice mit weiteren Abfragen erweitern.
-    * Erfüllt: 
-    * Bis zum nächsten Termin: 
+    * Erfüllt: Permissions können abgerufen.
+    * Bis zum nächsten Termin: -
 * Clustering von Daten vom Datenbankinhalt:
     * Ziel: Zu große Cluster in kleinere aufteilen.
-    * Erfüllt: 
-    * Bis zum nächsten Termin: 
+    * Erfüllt: Verkleinert, dafür schlechtere Qualität erhalten.
+    * Bis zum nächsten Termin: Qualität verbessern.
 * Wiki/Dokumentation:
     * Ziel: Webservice Dokumentation erweitern.
     * Erfüllt: 
