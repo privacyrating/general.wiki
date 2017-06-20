@@ -2,8 +2,8 @@
 **Umfang:**
 * App Design optimieren:
     * Ziel: Search Funktion, Compare Funktion, Permissions und Farbverlauf implementieren.
-    * Erfüllt: 
-    * Bis zum nächsten Termin: 
+    * Erfüllt: Vollfunktionsfähig.
+    * Bis zum nächsten Termin: bugfixing.
 * Webservice in Bearbeitung:
     * Ziel: Webservice mit weiteren Abfragen erweitern.
     * Erfüllt: Permissions können abgerufen.
@@ -30,8 +30,8 @@ Bis zum 21.06 die Fertigstellung der App und Frau Dr. Serna vorstellen.
 
 | Name   | Wochenzeit | Gesamt Zeit |
 |:---:|:---:|:---:|
-| George |   20:42   |  93h 49min  |
-| Rodion |   15:00   |  87h 00in   |
+| George |   14:43   |  108h 32min  |
+| Rodion |   06:00   |  93h 00in   |
 | Simon  |   11:20   |  83h 20min  |
 | Robert |   08:19   | 141h 31min  |
 | Viktor |   03:20   |  66h 35min  |
