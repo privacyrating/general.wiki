@@ -3,7 +3,7 @@
 * App Design optimieren:
     * Ziel: Search Funktion, Compare Funktion, Permissions und Farbverlauf implementieren.
     * Erfüllt: Vollfunktionsfähig.
-    * Bis zum nächsten Termin: bugfixing, evtl. Feedback von Frau Dr. Serna.
+    * Bis zum nächsten Termin: bugfixing, neues App Icon, evtl. Feedback von Frau Dr. Serna.
 * Webservice in Bearbeitung:
     * Ziel: Webservice mit weiteren Abfragen erweitern.
     * Erfüllt: Permissions können abgerufen.
