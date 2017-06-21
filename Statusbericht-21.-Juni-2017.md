@@ -3,22 +3,18 @@
 * App Design optimieren:
     * Ziel: Search Funktion, Compare Funktion, Permissions und Farbverlauf implementieren.
     * Erfüllt: Vollfunktionsfähig.
-    * Bis zum nächsten Termin: bugfixing.
+    * Bis zum nächsten Termin: bugfixing, evtl. Feedback von Frau Dr. Serna.
 * Webservice in Bearbeitung:
     * Ziel: Webservice mit weiteren Abfragen erweitern.
     * Erfüllt: Permissions können abgerufen.
-    * Bis zum nächsten Termin: -
+    * Bis zum nächsten Termin: Search Funktion mit permissions erweitern. Permission Zusammenfassung zu Kategorie hinzufügen.
 * Clustering von Daten vom Datenbankinhalt:
     * Ziel: Zu große Cluster in kleinere aufteilen.
     * Erfüllt: Verkleinert, dafür schlechtere Qualität erhalten.
     * Bis zum nächsten Termin: Qualität verbessern.
-* Wiki/Dokumentation:
-    * Ziel: Webservice Dokumentation erweitern.
-    * Erfüllt: 
-    * Bis zum nächsten Termin: 
 * Präsentation vorbereiten:
     * Ziel: Ablauf vorbereiten mit folgenden Themen: App, Folien, Webservice Beispiel, Cluster Beispiel.
-    * Erfüllt: Präsentation vorbereitet und vorgestellt.
+    * Erfüllt: Präsentation vorbereitet.
     * Bis zum nächsten Termin: -
 
 **Qualität:**
