@@ -6,6 +6,7 @@
 * [Projektplan Stand 17.05.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-17.05.2017)
 * [Projektplan Stand 31.05.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-31.05.2017)
 * [Projektplan Stand ab 01.06.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-ab-01.06.2017)
+* [Projektplan Stand 28.06.2017 bis Semesterende](https://github.com/privacyrating/general/wiki/Projektplan-Stand-28.06.2017-bis-Semesterende)
 
 **Statusberichte:**
 * [Statusbericht 07. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-07.-Juni-2017)
