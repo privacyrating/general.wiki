@@ -23,7 +23,7 @@
  
 
 ### Projektdauer:
-To-Do
+
 
 ### Projektkosten:
 
