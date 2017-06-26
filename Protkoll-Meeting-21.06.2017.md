@@ -1,0 +1,17 @@
+-	Agenda wird vorgestellt
+-	App Vorstellung, Design, Grundgerüst + finale Version anhand von Bildern
+-	Background bzw. Ampel System einführen mit kleinen farblichen Punkten, anstatt die Apps komplett farblich zu markieren [Feedback]
+-	Info das man die Apps vergleichen kann[Feedback]
+-	Sterne Rating hervorheben vom Google-Playstore[Feedback]
+-	Rating von uns einführen evtl. mit einer Bar[Feedback]
+-	Icons der Apps implementieren[Feedback]
+-	Webservice wird vorgestellt
+-	Clustering/Scoring wird vorgestellt
+-	Statt die Kategorie Garbage zu nennen, wird Sonstige empfohlen[Feedback]
+-	Scoring wird besprochen
+-	Feedback für Scoring
+-	Scoping als nächster Punkt
+-	Ziele für das Ende des Projekts werden besprochen
+-	Scoring nochmal erweitern, normale Permissions mit Permissions with Penalties erweitern[Feedback]
+-	Webservice optimieren[Feedback]
+-	App optimieren, wie anfangs erwähnt[Feedback]
