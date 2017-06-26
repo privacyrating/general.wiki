@@ -3,9 +3,9 @@
 * Klausurphase.
 
 Plan bis Semesterende:
-* Erstes Treffen nach der Klausurphase.
 * Dokumentation erstellen.
 * App: Permissions in der Beschreibung farbig codieren.
+* Permissions nach Privatssphärezugriff richten
 
 Dokumentation: 
 * JavaDoc für die App
