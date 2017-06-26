@@ -12,6 +12,7 @@
 * [Statusbericht 07. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-07.-Juni-2017)
 * [Statusbericht 14. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-14.-Juni-2017)
 * [Statusbericht 21. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-21.-Juni-2017)
+* [Statusbericht 28. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-28.-Juni-2017)
 
 **App:**
 * [Aufgabenbereich](https://github.com/privacyrating/general/wiki/Aufgabenbereich)
@@ -20,3 +21,6 @@
 
 **Dokumentation und Logbuch:**
 * [Log](https://github.com/privacyrating/general/wiki/Log)
+
+**Prokoll:**
+* [Protkoll Meeting vom 21.06.2017](https://github.com/privacyrating/general/wiki/Protkoll-Meeting-vom-21.06.2017)
