@@ -5,7 +5,7 @@
 Plan bis Semesterende:
 * Dokumentation erstellen.
 * App: Permissions in der Beschreibung farbig codieren.
-* Permissions nach Privatssphärezugriff richten
+* Permissions nach Privatssphärezugriff gewichten.
 
 Dokumentation: 
 * JavaDoc für die App
