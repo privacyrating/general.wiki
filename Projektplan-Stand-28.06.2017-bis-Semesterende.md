@@ -4,11 +4,13 @@
 
 Plan bis Semesterende:
 * Erstes Treffen nach der Klausurphase.
-* Bug Fixing und verbessern der Bausteine.
+* Dokumentation erstellen.
+* App: Permissions in der Beschreibung farbig codieren.
 
 Dokumentation: 
 * JavaDoc für die App
-* Swagger für den Webservice
+* Swagger für den Webservice 
+
 Wiki:
 * App
 * Webservice
