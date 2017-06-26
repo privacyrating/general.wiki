@@ -20,10 +20,8 @@
     * Ziel: Protokoll abtippen und im Wiki ablegen.
 
 **Qualität:**
- * Feedback von Frau Dr. Serna zum Cluster und zur App.
-    * App: 
-    * Cluster/Scoring: - Scoring nochmal erweitern, normale Permissions mit Permissions with Penalties erweitern.
  
+
 ### Projektdauer:
 To-Do
 
