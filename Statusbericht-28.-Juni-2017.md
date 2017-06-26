@@ -2,16 +2,16 @@
 **Umfang:**
 * App Design optimieren:
     * Ziel: Search Funktion, Compare Funktion, Permissions und Farbverlauf verändern. Icon und eigenes Rating hinzufügen.
-    * Erfüllt: 
+    * Erfüllt: Erledigt.
     * Bis zum nächsten Termin: 
 * Webservice in Bearbeitung:
     * Ziel: Webservice mit weiteren Abfragen erweitern für die App.
-    * Erfüllt:
-    * Bis zum nächsten Termin:
+    * Erfüllt: Erledigt.
+    * Bis zum nächsten Termin: -
 * Scoring:
     * Ziel: Permissions bei der Bewertung der einzelnen Apps gewichten.
-    * Erfüllt: 
-    * Bis zum nächsten Termin: 
+    * Erfüllt: Erledigt.
+    * Bis zum nächsten Termin: -
 * Projektplan bis Semesterende vorbereiten:
     * Ziel: Projektplan erstellen.
     * Erfüllt: 
@@ -22,7 +22,7 @@
 **Qualität:**
  * Feedback von Frau Dr. Serna zum Cluster und zur App.
     * App: 
-    * Cluster/Scoring: 
+    * Cluster/Scoring: - Scoring nochmal erweitern, normale Permissions mit Permissions with Penalties erweitern.
  
 ### Projektdauer:
 To-Do
