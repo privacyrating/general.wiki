@@ -18,7 +18,6 @@
     * Bis zum nächsten Termin: -
 
 **Qualität:**
- * Feedback von Frau Dr. Serna zum Cluster und zur App.
  
 ### Projektdauer:
 Bis zum 21.06 die Fertigstellung der App und Frau Dr. Serna vorstellen.
