@@ -2,8 +2,8 @@
 **Umfang:**
 * App Design optimieren:
     * Ziel: Search Funktion, Compare Funktion, Permissions und Farbverlauf verändern. Icon und eigenes Rating hinzufügen.
-    * Erfüllt: teilweise erledigt.
-    * Bis zum nächsten Termin: Icons für die Apps und Rating hinzufügen. Permissions farbig codieren.
+    * Erfüllt: App Farbverlauf und Search Funktion (Permission Anzahl hinzufügen) angepasst.
+    * Bis zum nächsten Termin: Compare Funktion (PlayStore Rating, eigenes Rating, Button für Link), Permissions in der Beschreibung farbig codieren. Icon für die Apps hinzufügen.
 * Webservice in Bearbeitung:
     * Ziel: Webservice mit weiteren Abfragen erweitern für die App.
     * Erfüllt: Erledigt.
@@ -30,7 +30,7 @@
 | Name   | Wochenzeit | Gesamt Zeit |
 |:---:|:---:|:---:|
 | George |   07:39   |  116h 11min  |
-| Rodion |   00:00   |  93h 00in   |
+| Rodion |   05:00   |  98h 00in   |
 | Simon  |   00:00   |  91h 50min  |
 | Robert |   09:00   | 161h 57min  |
 | Viktor |   00:00   |  80h 55min  |
