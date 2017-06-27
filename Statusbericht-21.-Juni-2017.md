@@ -30,7 +30,7 @@ Bis zum 21.06 die Fertigstellung der App und Frau Dr. Serna vorstellen.
 | Rodion |   06:00   |  93h 00in   |
 | Simon  |   08:30   |  91h 50min  |
 | Robert |   11:26   | 152h 57min  |
-| Viktor |   14:20   |  80h 55min  |
+| Viktor |   09:47   |  90h 43min  |
 
 ### Projektrisiken:
 * Ggfs. Wissen aneignen.
