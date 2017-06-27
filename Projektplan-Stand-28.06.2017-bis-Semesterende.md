@@ -4,7 +4,7 @@
 
 Plan bis Semesterende:
 * Dokumentation erstellen.
-* App: Permissions in der Beschreibung farbig codieren.
+* App: Permissions in der Beschreibung farbig codieren. Icon für die Apps und Rating hinzufügen.
 * Permissions nach Privatssphärezugriff gewichten.
 
 Dokumentation: 
