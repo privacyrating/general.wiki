@@ -18,6 +18,7 @@
     * Bis zum nächsten Termin: -
 * Protkoll aufarbeiten:
     * Ziel: Protokoll abtippen und im Wiki ablegen.
+    * Erfüllt: erledigt.
 
 **Qualität:**
  
