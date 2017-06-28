@@ -34,7 +34,7 @@
 | Rodion |   05:00   |  98h 00in   |
 | Simon  |   00:00   |  91h 50min  |
 | Robert |   09:00   | 161h 57min  |
-| Viktor |   00:00   |  80h 55min  |
+| Viktor |   09:47   |  90h 42min  |
 
 ### Projektrisiken:
 * Ggfs. Wissen aneignen.
