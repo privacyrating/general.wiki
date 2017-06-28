@@ -2,7 +2,7 @@
 **Umfang:**
 * App Design optimieren:
     * Ziel: Search Funktion, Compare Funktion, Permissions und Farbverlauf verändern. Icon und eigenes Rating hinzufügen.
-    * Erfüllt: App Farbverlauf und Search Funktion (Permission Anzahl hinzufügen) angepasst.
+    * Erfüllt: App Farbverlauf und Search Funktion (Permission Anzahl hinzufügen) angepasst. Compare funktionalität verändert.
     * Bis zum nächsten Termin: Compare Funktion (PlayStore Rating, eigenes Rating, Button für Link), Permissions in der Beschreibung farbig codieren. Icon für die Apps hinzufügen.
 * Webservice in Bearbeitung:
     * Ziel: Webservice mit weiteren Abfragen erweitern für die App.
