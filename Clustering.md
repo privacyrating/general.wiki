@@ -9,4 +9,6 @@ If [Julia](https://julialang.org) would be supported by more platforms and the d
 
 Clustering algorithm can only use numeric values, so we had to transform the title and description of each app, which we use for clustering, into an _app x feature_ matrix containing the relative frequenzy of significant features (words).
 
-To achive this we used the [TfidfVectorizer](http://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html) from SciKit.
+To achive this we used the [TfidfVectorizer](http://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html) from SciKit. TF-IDF needs two values:
+* min_df - ignore terms that have a document frequency strictly lower than the given threshold
+* max_df - ignore terms that have a document frequency strictly higher than the given threshold (corpus-specific stop words)
