@@ -20,7 +20,10 @@
 **App:**
 * [Aufgabenbereich](https://github.com/privacyrating/general/wiki/Aufgabenbereich)
 * [App-Beschreibung](https://github.com/privacyrating/general/wiki/App-Beschreibung)
+
+**Server:**
 * [Datenbank](https://github.com/privacyrating/general/wiki/Datenbank)
+* [Python](https://github.com/privacyrating/general/wiki/Python)
 
 **Dokumentation und Logbuch:**
 * [Log](https://github.com/privacyrating/general/wiki/Log)
