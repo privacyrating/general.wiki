@@ -44,4 +44,17 @@ DBSCAN uses the distance between each sample to decide if a sample belongs to a 
 
 and some more...
 
-As you can see, the cosine similarity is a good metric for clustering text documents.
+As you can see, the cosine similarity is a good metric for clustering text documents and often used by the community.
+
+# Find good parameters
+While TF-IDF needs min-df and max-df, DBSCAN also needs a good value for the epsilon (the maximal distance between points). To find these values and maybe discover some connections between them, we combined always two different dimensions and take a look at the results.
+
+In the beginning we tried to cluster a [dataset](http://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_20newsgroups.html) for testing. We combined the dimensions min-df (absolute) and max-df (relative) and looked at the loss of documents and the amount of discovered clusters.   
+![df_3_cosin](https://github.com/privacyrating/general/blob/master/presentation/img/df_3_cosin.png)
+![df_3_cosin_nofc](https://github.com/privacyrating/general/blob/master/presentation/img/df_3_cosin_nofc.png)
+
+As you can see, we have a strange behavior between document loss and number of cluster. We expected to see, that if the document loss lows down, the number of clusters would rise up. In real the opposite happened.
+
+In fact, that max-df doesn't result big deviation, we taked a good looking value for it and combined min-df and epsilon in the next step.   
+![df_eps_1_cosin](https://github.com/privacyrating/general/blob/master/presentation/img/df_eps_1_cosin.png)
+![df_eps_1_cosin_nofc](https://github.com/privacyrating/general/blob/master/presentation/img/df_eps_1_cosin_nofc.png)
