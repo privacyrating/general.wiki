@@ -9,6 +9,8 @@ Ecxept for view tables, which containing "View" at the end of the name.
 
 To create this database, you can use [this](https://github.com/privacyrating/general/blob/master/database/create.sql) SQL script or our latest backup.
 
+You need to install `php5-mysqlnd` instead of `php5-mysql` to use the webservice.
+
 Usefull sources:
 * https://wiki.ubuntuusers.de/MariaDB/
 * https://www.digitalocean.com/community/tutorials/how-to-secure-mysql-and-mariadb-databases-in-a-linux-vps
