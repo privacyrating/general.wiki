@@ -23,7 +23,7 @@
 
 **Server:**
 * [Clustering](https://github.com/privacyrating/general/wiki/Clustering)
-* [Database](https://github.com/privacyrating/general/wiki/Datenbank)
+* [Database](https://github.com/privacyrating/general/wiki/Database)
 * [GooglePlay Scraper](https://github.com/privacyrating/general/wiki/Scraper)
 * [Python](https://github.com/privacyrating/general/wiki/Python)
 * [Scoring](https://github.com/privacyrating/general/wiki/Scoring)
