@@ -78,9 +78,9 @@ At the end we decided to use this values for our clustering:
 * min-samples: 30
 * features: 1500
 
-We now have 42 clusters but a document lost of more than 50%.
+We now have 42 clusters but a document lost of more than 50% and a too big cluster.
 
-# Combining algorithm
+# Combining algorithms
 
 We tried three different ways to get away this loss.
 
@@ -97,4 +97,4 @@ As a classifier to assign the noise from DBSCAN to the resulted clusters wie tri
 * [AdaBoost](http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostClassifier.html)
 * [KNeighbors](http://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html)
 
-Only KNeighbors provided satisfactory results.
+Only KNeighbors provided satisfactory results, but the big cluster got bigger.
