@@ -58,3 +58,9 @@ As you can see, we have a strange behavior between document loss and number of c
 In fact, that max-df doesn't result big deviation, we taked a good looking value for it and combined min-df and epsilon in the next step.   
 ![df_eps_1_cosin](https://github.com/privacyrating/general/blob/master/presentation/img/df_eps_1_cosin.png)
 ![df_eps_1_cosin_nofc](https://github.com/privacyrating/general/blob/master/presentation/img/df_eps_1_cosin_nofc.png)
+
+Now in fact that we know more about how to work with text documents we tried to analyze the android apps. At beginning olny a few, later with an amount of 20,000 apps.   
+![gp_2_cosin](https://github.com/privacyrating/general/blob/master/presentation/img/gp_2_cosin.png)
+![gp_2_cosin_nofc](https://github.com/privacyrating/general/blob/master/presentation/img/gp_2_cosin_nofc.png)
+
+We noticed quickly that we need to use a relative value for min-df. Finding a good relative value wasn't easy. We thought we have a good amount of clusters with less noise, but noticed that one or two clusters containing nearly all apps. We simply forgot to monitor the quality of the TF-IDF feature extraction. It contained only 5-10 words because we snipped all others off with our values for min-df and max-df.
