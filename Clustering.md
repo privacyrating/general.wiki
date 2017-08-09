@@ -100,10 +100,10 @@ As a classifier to assign the noise from DBSCAN to the resulted clusters wie tri
 Only KNeighbors provided satisfactory results, but the big cluster got bigger.
 
 You can find our implementation in these files:
-* db_kama.py - used for research
-* db_kama_features.py - used for research (features)
-* db_kmeans.py - used for generating clusters (Clustering_id: 0-2)
-* db_sample.py - old script, used for research
+* [db_kama.py](https://github.com/privacyrating/general/blob/master/clustering/db_kama.py) - used for research
+* [db_kama_features.py](https://github.com/privacyrating/general/blob/master/clustering/db_kama_features.py) - used for research (features)
+* [db_kmeans.py](https://github.com/privacyrating/general/blob/master/clustering/db_kmeans.py) - used for generating clusters (Clustering_id: 0-2)
+* [db_sample.py](https://github.com/privacyrating/general/blob/master/clustering/db_sample.py) - old script, used for research
 
 kama: (German) Kombiniere alles mit allem, (English) Combine everything with everything
 
