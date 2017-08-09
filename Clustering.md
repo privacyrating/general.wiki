@@ -98,3 +98,24 @@ As a classifier to assign the noise from DBSCAN to the resulted clusters wie tri
 * [KNeighbors](http://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html)
 
 Only KNeighbors provided satisfactory results, but the big cluster got bigger.
+
+You can find our implementation in these files:
+* db_kama.py - used for research
+* db_kama_features.py - used for research (features)
+* db_kmeans.py - used for generating clusters (Clustering_id: 0-2)
+* db_sample.py - old script, used for research
+
+kama: (German) Kombiniere alles mit allem, (English) Combine everything with everything
+
+# Hierarchical DBSCAN
+
+To split up too large clusters we tried to use the [hierarchical extension](https://pypi.python.org/pypi/hdbscan/) from DBSCAN but it blew up the memory.
+
+We wrote our own algorithm similar to the idea behind HDBSCAN, combining DBSCAN and KNeighbors and called it **D**ensity- and **C**lassified-**B**ased **S**patial **C**lustering of **A**pplications. We used DBSCAN again on big cluster with a smaller epsilon and added the new clusters back to the others. The new noise got assigned by KNeighbors back to all clusters.
+
+We was not satisfied with the results, because at every iteration we splattered the noise (we call it garbage) all over the clusters.
+
+You can find our implementation in these files:
+* dcbsca.py
+* dcbsca2.py
+* dcbsca3.py
