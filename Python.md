@@ -18,3 +18,8 @@ or this:
 
 And this package:
 `sudo apt-get install libmysqlclient-dev`
+
+Usefull sources:
+* https://learnxinyminutes.com/docs/de-de/python-de/
+* http://scikit-learn.org/stable/datasets/#general-dataset-api
+* https://mariadb.com/resources/blog/how-connect-python-programs-mariadb
