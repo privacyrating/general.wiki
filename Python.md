@@ -15,3 +15,6 @@ You also need the mysql-connector for python. Installing this seems not always t
 `pip install --egg mysql-connector-python-rf`
 or this:
 `apt-get install python-mysqldb python-mysql.connector`
+
+And this package:
+`sudo apt-get install libmysqlclient-dev`
