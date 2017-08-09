@@ -77,3 +77,24 @@ At the end we decided to use this values for our clustering:
 * eps: 0.45
 * min-samples: 30
 * features: 1500
+
+We now have 42 clusters but a document lost of more than 50%.
+
+# Combining algorithm
+
+We tried three different ways to get away this loss.
+
+* Combinding the clusters from DBSCAN with a classifier (Clustering_id: 0)
+* Combinding number of clusters from DBSCAN with K-MEANS  (Clustering_id: 1)
+* Using the number of categories from GooglePlay for K-MEANS  (Clustering_id: 2)
+
+Due to the fact that the number of clusters from DBSCAN and the number of categories from GooglePlay are nearly the same, we got similar results, but not satisfactory.
+
+As a classifier to assign the noise from DBSCAN to the resulted clusters wie tried:
+* [DecisionTree](http://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html)
+* [BernoulliNB](http://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.BernoulliNB.html)
+* [MLP](http://scikit-learn.org/stable/modules/generated/sklearn.neural_network.MLPClassifier.html)
+* [AdaBoost](http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostClassifier.html)
+* [KNeighbors](http://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html)
+
+Only KNeighbors provided satisfactory results.
