@@ -8,3 +8,9 @@ Every table name and primary key starts with an uppercase letter. If the name is
 Ecxept for view tables, which containing "View" at the end of the name.
 
 To create this database, you can use [this](https://github.com/privacyrating/general/blob/master/database/create.sql) SQL script or our latest backup.
+
+Usefull sources:
+* https://wiki.ubuntuusers.de/MariaDB/
+* https://www.digitalocean.com/community/tutorials/how-to-secure-mysql-and-mariadb-databases-in-a-linux-vps
+* https://mariadb.com/kb/en/mariadb/mysqldump/
+* https://secure.php.net/manual/en/mysqli-stmt.get-result.php
