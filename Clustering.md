@@ -64,3 +64,16 @@ Now in fact that we know more about how to work with text documents we tried to 
 ![gp_2_cosin_nofc](https://github.com/privacyrating/general/blob/master/presentation/img/gp_2_cosin_nofc.png)
 
 We noticed quickly that we need to use a relative value for min-df. Finding a good relative value wasn't easy. We thought we have a good amount of clusters with less noise, but noticed that one or two clusters containing nearly all apps. We simply forgot to monitor the quality of the TF-IDF feature extraction. It contained only 5-10 words because we snipped all others off with our values for min-df and max-df.
+
+After discovering this, we monitored the quality of TF-IDF at every following step. We also wanted to know how many features are needed to get good results and at which point the result got overfeeded. So we combined the amount of apps and the amount of features.
+![features_3](https://github.com/privacyrating/general/blob/master/presentation/img/features_3.png)
+![features_3_nofc](https://github.com/privacyrating/general/blob/master/presentation/img/features_3_nofc.png)
+
+# Our values
+
+At the end we decided to use this values for our clustering:
+* max-df: 0.01
+* min-df: 0.005
+* eps: 0.45
+* min-samples: 30
+* features: 1500
