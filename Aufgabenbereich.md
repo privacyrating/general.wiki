@@ -16,7 +16,7 @@ Aufgabe der Studenten: <br/>
 
 Erstellung einer Android Applikation, welche die Daten aus dem Android PlayStore ausliest und weiterverarbeitet. Hauptaufgabe hierbei ist, die Apps nach den Berechtigungen zu sortieren und zu bewerten.
 
-Aufgabe George,Rodion und Viktor: <br/>
+Aufgabe George,Rodion und Viktor: 
 Unsere Aufgabe besteht darin, die App zu entwerfen und diese dann mit Android Studio zu realisieren.
 
 Aufgabe Simon:
