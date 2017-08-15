@@ -20,7 +20,7 @@ Hier kann man nach Apps suchen, diese werden auch mit Icons und Permissions darg
 **Reiter Compare:** <br/>
 Hier lassen sich zwei Apps miteinander vergleichen.
 Die Compare Funktion ist nicht von überall zugänglich. Zunächst einmal geht man auf den Reiter Categorie und wählt dort eine Categorie aus. 
-Ab dem Zeitpunkt ist der Reiter "Compare" aktiv, beim anklicken vom Reiter "Compare" wird eine neue Seite geladen und es  erscheinen die Apps die man vergleichen möchte mit einem Kontrollkästchen versehen. Man wählt zwei Apps aus über das Kontrollkästchen, anschließend öffnet sich eine neue Seite, welche die zwei ausgewählten Apps nebeneinander anzeigt und deren Informationen bezüglich Permissions, Rating, mindest Downloads, Kosten der App und ein Link zum PlayStore auflistet.
+Ab dem Zeitpunkt ist der Reiter "Compare" aktiv, beim anklicken vom Reiter "Compare" wird eine neue Seite geladen und es  erscheinen Apps, die nun mit einem Kontrollkästchen versehen sind. Man wählt zwei Apps aus über das Kontrollkästchen, anschließend öffnet sich eine neue Seite, welche die zwei ausgewählten Apps nebeneinander anzeigt und deren Informationen bezüglich Permissions, Rating, mindest Downloads, Kosten der App und ein Link zum PlayStore auflistet.
 
 **Reiter about:** <br/>
 Infos
