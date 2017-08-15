@@ -23,4 +23,4 @@ Die Compare Funktion ist nicht von überall zugänglich. Zunächst einmal geht m
 Ab dem Zeitpunkt ist der Reiter "Compare" aktiv, beim anklicken vom Reiter "Compare" wird eine neue Seite geladen und es  erscheinen Apps, die nun mit einem Kontrollkästchen versehen sind. Man wählt zwei Apps aus über das Kontrollkästchen, anschließend öffnet sich eine neue Seite, welche die zwei ausgewählten Apps nebeneinander anzeigt und deren Informationen bezüglich Permissions, Rating, mindest Downloads, Kosten der App und ein Link zum PlayStore auflistet.
 
 **Reiter about:** <br/>
-Infos
+Infos über das Privacy Ranking Team
