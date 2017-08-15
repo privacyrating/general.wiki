@@ -2,7 +2,7 @@
 Die Aufgabe vom Team "Privacy Ranking" ist es, eine Android App zu programmieren, welche die Daten der Apps aus dem Android PlayStore erfasst, weiterverarbeitet und nach guten bzw. schlechten Permissions kategorisiert und diese dann dementsprechend einstuft.
 
 
-**Aussehen, Bedienung und Anleitung der App:** <br/>
+**Anleitung der App:** <br/>
 
 **Reiter Categorie:** <br/>
 * Seite 1: 
