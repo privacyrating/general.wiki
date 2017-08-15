@@ -21,7 +21,7 @@
 * [Aufgabenbereich](https://github.com/privacyrating/general/wiki/Aufgabenbereich)
 * [App-Beschreibung](https://github.com/privacyrating/general/wiki/App-Beschreibung)
 * [App Programmierung](...)
-* [Download Privacy Ranking App](...)
+* [Download Privacy Ranking App](https://github.com/privacyrating/general/tree/master/app)
 * [Privacy Ranking Website](http://privacyranking.cs.hs-rm.de/)
 
 **Server:**
