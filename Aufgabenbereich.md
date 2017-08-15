@@ -26,5 +26,3 @@ Aufgabe Robert:<br/>
 Robert ist für das Auslesen der Daten aus dem Playstore zuständig, die er anschließend mit einem Algoritmus durchläuft und nach guten und schlechten Permissions kategorisiert.
 
 
-Aufgabe Robert:
-Seine Aufa
