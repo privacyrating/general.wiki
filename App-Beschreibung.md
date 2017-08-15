@@ -3,6 +3,7 @@ Die Aufgabe vom Team "Privacy Ranking" ist es, eine Android App zu programmieren
 
 
 **Aussehen, Bedienung und Anleitung der App:** <br/>
+
 **Reiter Categorie:** <br/>
 * Seite 1: 
 Auf der Startseite der App werden die Kategorien aufgelistet.
