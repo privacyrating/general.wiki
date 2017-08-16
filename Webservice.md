@@ -18,8 +18,8 @@ This is done by using the Slim container and let it use [PDO](http://php.net/man
 
 I'll explain what happens at a call with the example of http://privacyranking.cs.hs-rm.de/perm/com.tinder
 
-``
-$app->get('/perm/[{id}]', function ($request, $response, $args) {
+`
+ $app->get('/perm/[{id}]', function ($request, $response, $args) {
 
     try
     {
