@@ -1,6 +1,6 @@
 # Description
 
-The task of the webservice is to access the database and process the data for use in the "Privacy Ranking" Application.
+The task of the webservice is to access the [database](https://github.com/privacyrating/general/wiki/Database) and process the data for use in the "Privacy Ranking" Application.
 
 # Resources
 
