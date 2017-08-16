@@ -5,7 +5,7 @@ Die Aufgabe vom Team "Privacy Ranking" bestand darin, eine Android Applikation z
 
 #     **Inhaltsverzeichnis**
 
-Hier sind alle Informationen zur Privacy Ranking App zu finden. Was war die Aufgabe der Studenten fürs Wahlprojekt und wie funktioniert die App.
+Hier finden Sie alle Informationen zur Privacy Ranking App. Was war die Aufgabe der Studenten, wie haben Sie es umgesetzt und wie funktioniert die App.
 Zugang zum Java Code, zur Website mit dem Inhalt und ein Download Link zur App: <br/>
 
 * [Aufgabenbereich](https://github.com/privacyrating/general/wiki/Aufgabenbereich)
