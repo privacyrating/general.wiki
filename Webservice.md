@@ -1,4 +1,4 @@
-# Task
+# Description
 
 The task of the webservice is to access the database and process the data for use in the "Privacy Ranking" Application.
 
