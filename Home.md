@@ -1,5 +1,7 @@
 # **Wahlprojekt Sommersemester 2017**
-Die Aufgabe vom Team "Privacy Ranking" ist es, eine Android Applikation zu erstellen, welche die Daten der Apps aus dem Android PlayStore ausliest, weiterverarbeitet und nach guten bzw. schlechten Permissions kategorisiert und diese dann dementsprechend einstuft.
+Die Aufgabe vom Team "Privacy Ranking" ist es, eine Android Applikation zu erstellen, welche die Daten der Apps aus dem Android PlayStore ausliest, weiterverarbeitet und nach guten bzw. schlechten Permissions kategorisiert und diese dann dementsprechend einstuft.<br/>
+
+
 
 #     **Inhaltsverzeichnis**
 
