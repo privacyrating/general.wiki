@@ -12,17 +12,22 @@ Viktor K. <br/>
 
 ***
  
-**Aufgabe der Studenten:** <br/>
+**Aufgabe von Team Privacy Ranking:** <br/>
 
-Die Aufgabe vom Team "Privacy Ranking" ist es, eine Android Applikation zu erstellen, welche die Daten der Apps aus dem Android PlayStore ausliest, weiterverarbeitet und nach guten bzw. schlechten Permissions kategorisiert und diese dann dementsprechend einstuft.
+Die Aufgabe vom Team "Privacy Ranking" ist es, eine Android Applikation zu erstellen, welche die Daten der Apps aus dem Android PlayStore ausliest, weiterverarbeitet und nach guten bzw. schlechten Permissions kategorisiert und diese dann dementsprechend einstuft. <br/>
+Getroffen haben wir uns dazu an folgenden Tagen: <br/>
+* Montags ab 09:30 Uhr
+* Mittwochs ab 10:00 Uhr gewesen
 
-Aufgabe George, Rodion und Viktor: <br/>
+<br/>**Aufgabenverteilung:**<br/>
+George, Rodion und Viktor: <br/>
 Deren Aufgabe bestand darin, die App zu entwerfen und diese dann mit Android Studio zu realisieren.
 
-Aufgabe Simon:<br/>
+Simon:<br/>
 Seine Aufgabe ist es, den Webserver aufzusetzen und mit den verarbeiteten Daten zu füllen, auf welchen wir dann per App zugreifen können.
 
-Aufgabe Robert:<br/>
+Robert:<br/>
 Robert ist für das Auslesen der Daten aus dem Playstore zuständig, die er anschließend mit einem Algoritmus durchläuft und nach guten und schlechten Permissions kategorisiert.
+
 
 
