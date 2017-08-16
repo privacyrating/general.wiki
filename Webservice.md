@@ -19,7 +19,7 @@ This is done by using the Slim container and let it use [PDO](http://php.net/man
 I'll explain what happens at a call with the example of http://privacyranking.cs.hs-rm.de/perm/com.tinder
 
 //TODO why isnt this working? 
-` 
+``` 
  $app->get('/perm/[{id}]', function ($request, $response, $args) {
 
     try
@@ -45,7 +45,7 @@ I'll explain what happens at a call with the example of http://privacyranking.cs
           echo '[{"name":'. $e->getMessage() .'}]';
     }
 });
- `
+ ```
   
 
 If someone calls this nginx has no coresponding php or html file so he sends it to the slim file, because we confugired it to do so. Slim checks if there is a route for server/perm/com.tinder and finds the upper code so it gets executed. The whole function is enclosed by a try/catch block in case there is something wrong with the database connection. At first a SELECT statement is prepared. This can be any select Statement in the databases language so the only difference between calls is the SELECT statement. Next the parameter in this case 'id' gets bound with the given App_id in this case 'com.tinder' this helps to prevent SQL-injections. When the parameter is bound the statement is executed and the result is requested into $category. If there is an recieved answer is is packed into json format and displayed on the site. We use JSON because there are many existing functions that can work with JSON server side as well as in the app developement.
