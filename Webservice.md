@@ -15,4 +15,33 @@ The $app object receives the database name, location and login data as parameter
 
 The next step is to prepare database access if we need it cause we dont want to be logged in to the database all the time.
 This is done by using the Slim container and let it use [PDO](http://php.net/manual/de/book.pdo.php) to build up the connection to the database when called.
+
+I'll explain what happens at a call with the example of http://privacyranking.cs.hs-rm.de/perm/com.tinder
+
+` $app->get('/perm/[{id}]', function ($request, $response, $args) {
+
+    try
+    {
+
+        $sth = $this->db->prepare("SELECT name, Permission_id, weight  FROM Apps NATURAL JOIN App_permissions NATURAL JOIN Permissions  WHERE App_id=:id");
+
+        $sth->bindParam("id",$args['id']);
+
+        $sth->execute();
+
+        $category = $sth->fetchAll();
+
+
+        if($category) {
+            return $this->response->withJson($category, 200);
+
+        } else {
+            throw new PDOException('"No Permissions needed."');
+        }
+
+    } catch(PDOException $e) {
+          echo '[{"name":'. $e->getMessage() .'}]';
+    }
+});
+`
  
