@@ -11,8 +11,8 @@ First of all we needed to install Slim, to do this we used [Composer](https://ge
 
 # Setup/todo
 In the php file we start with a couple of imports, then we create the $app object that is the start of the slim 'magic'.
-The $app object receives the database name, location and login data as parameters. Every call to the server that has no coresponding *.php or *.html file will get handeld by the app object.
+The $app object receives the database name, location and login data as parameters. Every call to the server that has no coresponding *.php or *.html file will get handled by the app object.
 
 The next step is to prepare database access if we need it cause we dont want to be logged in to the database all the time.
-This is done by using the Slim container and let it use [PDO](http://php.net/manual/de/book.pdo.php) to build up the connection to the database when called
+This is done by using the Slim container and let it use [PDO](http://php.net/manual/de/book.pdo.php) to build up the connection to the database when called.
  
