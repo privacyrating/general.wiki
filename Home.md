@@ -1,22 +1,9 @@
+Die Aufgabe vom Team "Privacy Ranking" ist es, eine Android Applikation zu erstellen, welche die Daten der Apps aus dem Android PlayStore ausliest, weiterverarbeitet und nach guten bzw. schlechten Permissions kategorisiert und diese dann dementsprechend einstuft.
+
 #     Inhaltsverzeichnis
 
-**Projektpläne:**
-* [Projektplan Stand 03.05.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-03.05.2017)
-* [Projektplan Stand 10.05.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-10.05.2017)
-* [Projektplan Stand 17.05.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-17.05.2017)
-* [Projektplan Stand 31.05.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-31.05.2017)
-* [Projektplan Stand ab 01.06.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-ab-01.06.2017)
-* [Projektplan Stand 28.06.2017 bis Semesterende](https://github.com/privacyrating/general/wiki/Projektplan-Stand-28.06.2017-bis-Semesterende)
-
-**Statusberichte:**
-* [Statusbericht 07. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-07.-Juni-2017)
-* [Statusbericht 14. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-14.-Juni-2017)
-* [Statusbericht 21. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-21.-Juni-2017)
-* [Statusbericht 28. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-28.-Juni-2017)
-
-**Prokoll:**
-* [Protkoll Meeting vom 21.06.2017](https://github.com/privacyrating/general/wiki/Protkoll-Meeting-vom-21.06.2017)
-
+Hier sind alle Informationen zur Privacy Ranking App zu finden. Was war die Aufgabe der Studenten fürs Wahlprojekt und wie funktioniert die App.
+Zugang zum Java Code, zur Website mit dem Inhalt und ein Download Link zur App.
 **App:**
 * [Aufgabenbereich](https://github.com/privacyrating/general/wiki/Aufgabenbereich)
 * [App-Beschreibung](https://github.com/privacyrating/general/wiki/App-Beschreibung)
@@ -24,6 +11,7 @@
 * [Download Privacy Ranking App](https://github.com/privacyrating/general/tree/master/App%20Download)
 * [Privacy Ranking Website](http://privacyranking.cs.hs-rm.de/)
 
+Hier finden Sie alles zu Daten, Beschaffung und Verarbeitung.
 **Server:**
 * [Clustering](https://github.com/privacyrating/general/wiki/Clustering)
 * [Database](https://github.com/privacyrating/general/wiki/Database)
@@ -34,4 +22,23 @@
 
 **Dokumentation und Logbuch:**
 * [Log](https://github.com/privacyrating/general/wiki/Log)
+
+Vom Semesterstart bis Ende, was war unser Plan und wie weit hat er sich verändert.
+**Projektpläne:**
+* [Projektplan Stand 03.05.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-03.05.2017)
+* [Projektplan Stand 10.05.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-10.05.2017)
+* [Projektplan Stand 17.05.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-17.05.2017)
+* [Projektplan Stand 31.05.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-31.05.2017)
+* [Projektplan Stand ab 01.06.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-ab-01.06.2017)
+* [Projektplan Stand 28.06.2017 bis Semesterende](https://github.com/privacyrating/general/wiki/Projektplan-Stand-28.06.2017-bis-Semesterende)
+
+Übersicht über die Aufgaben und Umsetzung.
+**Statusberichte:**
+* [Statusbericht 07. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-07.-Juni-2017)
+* [Statusbericht 14. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-14.-Juni-2017)
+* [Statusbericht 21. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-21.-Juni-2017)
+* [Statusbericht 28. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-28.-Juni-2017)
+
+**Prokoll:**
+* [Protkoll Meeting vom 21.06.2017](https://github.com/privacyrating/general/wiki/Protkoll-Meeting-vom-21.06.2017)
 
