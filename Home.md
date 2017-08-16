@@ -39,7 +39,7 @@ Zugang zum Java Code, zur Website mit dem Inhalt und ein Download Link zur App: 
 * [Statusbericht 21. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-21.-Juni-2017)
 * [Statusbericht 28. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-28.-Juni-2017)
 
-<br/>Prokoll:
+<br/>Prokollberichte von den Meetings mit Frau Dr. Serna:
 * [Protkoll Meeting vom 24.05.2017](https://github.com/privacyrating/general/wiki/Protkoll-Meeting-vom-24.05.2017)
 * [Protkoll Meeting vom 21.06.2017](https://github.com/privacyrating/general/wiki/Protkoll-Meeting-vom-21.06.2017)
 
