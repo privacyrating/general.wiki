@@ -30,6 +30,7 @@
 * [GooglePlay Scraper](https://github.com/privacyrating/general/wiki/Scraper)
 * [Python](https://github.com/privacyrating/general/wiki/Python)
 * [Scoring](https://github.com/privacyrating/general/wiki/Scoring)
+* [Webservice](https://github.com/privacyrating/general/wiki/Webservice)
 
 **Dokumentation und Logbuch:**
 * [Log](https://github.com/privacyrating/general/wiki/Log)
