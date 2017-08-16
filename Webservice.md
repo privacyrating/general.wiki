@@ -7,4 +7,12 @@ The task of the webservice is to access the database and process the data for us
 To create the Webservice we used [php](http://php.net/) and the [Slim Framework](https://www.slimframework.com/). To connect us to the outside we used [nginx](https://nginx.org/en/)
 
 # Preperations
-First of all we needed to install Slim, to do this we used [Composer](https://getcomposer.org/). Because our server runs on the server of the RheinMain University of Applied Sciences we werent able to download slim directly to the server but had to download it to an other pc first and move it to the server. After slim was installed it was necessary to configurate the nginx. Like setting the root folder and stuff, but most importantly we needed to create rewrite rules so slim can handle the routing of requests. 
+First of all we needed to install Slim, to do this we used [Composer](https://getcomposer.org/). Because our server runs on the server of the RheinMain University of Applied Sciences we werent able to download slim directly to the server but had to download it to an other pc first and move it to the server. After slim was installed it was necessary to configurate the nginx. Like setting the root folder and stuff, but most importantly we needed to create rewrite rules so slim can handle the routing of requests.
+
+# Setup/todo
+In the php file we start with a couple of imports, then we create the $app object that is the start of the slim 'magic'.
+The $app object receives the database name, location and login data as parameters. Every call to the server that has no coresponding *.php or *.html file will get handeld by the app object.
+
+The next step is to prepare database access if we need it cause we dont want to be logged in to the database all the time.
+This is done by using the Slim container and let it use [PDO](http://php.net/manual/de/book.pdo.php) to build up the connection to the database when called
+ 
