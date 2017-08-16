@@ -40,6 +40,6 @@ Auflistung aller Statusberichte mit übersicht über die Aufgaben und Umsetzung:
 * [Statusbericht 21. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-21.-Juni-2017)
 * [Statusbericht 28. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-28.-Juni-2017)
 
-**Prokoll:**
+Prokoll:
 * [Protkoll Meeting vom 21.06.2017](https://github.com/privacyrating/general/wiki/Protkoll-Meeting-vom-21.06.2017)
 
