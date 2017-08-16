@@ -40,6 +40,7 @@ Zugang zum Java Code, zur Website mit dem Inhalt und ein Download Link zur App: 
 * [Statusbericht 28. Juni 2017](https://github.com/privacyrating/general/wiki/Statusbericht-28.-Juni-2017)
 
 <br/>Prokoll:
+* [Protkoll Meeting vom 24.05.2017](https://github.com/privacyrating/general/wiki/Protkoll-Meeting-vom-24.05.2017)
 * [Protkoll Meeting vom 21.06.2017](https://github.com/privacyrating/general/wiki/Protkoll-Meeting-vom-21.06.2017)
 
 <br/>Dokumentation und Logbuch:
