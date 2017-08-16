@@ -21,9 +21,6 @@ Zugang zum Java Code, zur Website mit dem Inhalt und ein Download Link zur App: 
 * [Scoring](https://github.com/privacyrating/general/wiki/Scoring)
 * [Webservice](https://github.com/privacyrating/general/wiki/Webservice)
 
-<br/>Dokumentation und Logbuch:
-* [Log](https://github.com/privacyrating/general/wiki/Log)
-
 <br/>Auflistung der Projektpläne vom Semesterstart bis Ende, was war unser Plan und wie weit hat er sich verändert:<br/>
 
 * [Projektplan Stand 03.05.2017](https://github.com/privacyrating/general/wiki/Projektplan-Stand-03.05.2017)
@@ -43,3 +40,5 @@ Zugang zum Java Code, zur Website mit dem Inhalt und ein Download Link zur App: 
 <br/>Prokoll:
 * [Protkoll Meeting vom 21.06.2017](https://github.com/privacyrating/general/wiki/Protkoll-Meeting-vom-21.06.2017)
 
+<br/>Dokumentation und Logbuch:
+* [Log](https://github.com/privacyrating/general/wiki/Log)
