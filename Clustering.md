@@ -116,6 +116,8 @@ We wrote our own algorithm similar to the idea behind HDBSCAN, combining DBSCAN 
 We was not satisfied with the results, because at every iteration we splattered the noise (we call it garbage) all over the clusters.
 
 You can find our implementation in these files:
-* dcbsca.py
-* dcbsca2.py
-* dcbsca3.py
+* [dcbsca.py](https://github.com/privacyrating/general/blob/master/clustering/dcbsca.py) (Clustering_id: 6)
+* [dcbsca2.py](https://github.com/privacyrating/general/blob/master/clustering/dcbsca2.py) (Clustering_id: 7)
+* [dcbsca3.py](https://github.com/privacyrating/general/blob/master/clustering/dcbsca3.py) (Clustering_id: 8)
+
+(Yes, these three files only differenciate in function `reduce_clusters(X, app_ids, labels)` and could be merged into one file)
