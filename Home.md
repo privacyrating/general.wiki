@@ -18,7 +18,7 @@ Zugang zum Java Code, zur Website mit dem Inhalt und ein Download Link zur App: 
 
 * [Clustering](Clustering)
 * [Database](Database)
-* [GooglePlay Scraper](Scraper)
+* [GooglePlay Scraper](GooglePlay-Scraper)
 * [Python](Python)
 * [Scoring](Scoring)
 * [Webservice](Webservice)
