@@ -16,12 +16,12 @@ Zugang zum Java Code, zur Website mit dem Inhalt und ein Download Link zur App: 
 
 <br/>Hier finden Sie alles zu Server, Daten, Datenbeschaffung und Verarbeitung:<br/>
 
-* [Clustering](https://github.com/privacyrating/general/wiki/Clustering)
-* [Database](https://github.com/privacyrating/general/wiki/Database)
-* [GooglePlay Scraper](https://github.com/privacyrating/general/wiki/Scraper)
-* [Python](https://github.com/privacyrating/general/wiki/Python)
-* [Scoring](https://github.com/privacyrating/general/wiki/Scoring)
-* [Webservice](https://github.com/privacyrating/general/wiki/Webservice)
+* [Clustering](Clustering)
+* [Database](Database)
+* [GooglePlay Scraper](Scraper)
+* [Python](Python)
+* [Scoring](Scoring)
+* [Webservice](Webservice)
 
 <br/>Auflistung der Projektpläne vom Semesterstart bis Ende, was war unser Plan und wie weit hat er sich verändert:<br/>
 
