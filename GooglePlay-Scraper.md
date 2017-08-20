@@ -37,7 +37,7 @@ Here is a listing of positions of all interesting informations
 * **min-downloads**: `[0][2][0][65]["42656262"][5]`
 * **max-downloads**: `[0][2][0][65]["42656262"][6]`
 * **costs**: `[0][2][0][13]`
-* **images**: `[0][2][0][11]` # '[4, ' => app icon
+* **images**: `[0][2][0][11]`  '[4, ' => app icon
 * **category**: `[0][2][0][14]`
 * **short description**: `[0][2][0][57]`
 * **developer**: `[0][2][0][65]["42656262"][0]`
