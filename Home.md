@@ -10,8 +10,8 @@ Zugang zum Java Code, zur Website mit dem Inhalt und ein Download Link zur App: 
 
 * [Aufgabenbereich](Aufgabenbereich)
 * [App-Beschreibung](App-Beschreibung)
-* [App Programmierung](App%20programming)
-* [Download Privacy Ranking App](App%20Download)
+* [App Programmierung](https://github.com/privacyrating/general/tree/master/App%20programming)
+* [Download Privacy Ranking App](https://github.com/privacyrating/general/tree/master/App%20Download)
 * [Privacy Ranking Website](http://privacyranking.cs.hs-rm.de/)
 
 <br/>Hier finden Sie alles zu Server, Daten, Datenbeschaffung und Verarbeitung:<br/>
