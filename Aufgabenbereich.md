@@ -27,7 +27,7 @@ Simon:<br/>
 Seine Aufgabe ist es, den Webserver aufzusetzen und mit den verarbeiteten Daten zu füllen, auf welchen wir dann per App zugreifen können.
 
 Robert:<br/>
-Robert ist für das Auslesen der Daten aus dem Playstore zuständig, die er anschließend mit einem Algoritmus durchläuft und nach guten und schlechten Permissions kategorisiert.
+Robert ist für das [Auslesen](https://github.com/privacyrating/general/wiki/Scraper) der Daten aus dem Playstore zuständig, welche er in einer [Datenbank](https://github.com/privacyrating/general/wiki/Database) persistiert und anschließend, sich ähnelnde Apps, mit einem Clustering-Algorithmus in Kategorien [aufteilt](https://github.com/privacyrating/general/wiki/Clustering). Danach führt er eine [Bewertung](https://github.com/privacyrating/general/wiki/Scoring) der Beeinflussung der Privatssphäre durch diese Apps durch.
 
 
 
