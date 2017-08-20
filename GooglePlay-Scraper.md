@@ -2,7 +2,7 @@ To get all needed information, we use the restful service from GooglePlay.
 
 You can find our implementation in these files:
 * [ScraPlay.py](https://github.com/privacyrating/general/blob/master/scrape/ScraPlay.py)
-(Our library to extract the information from GooglePlay)
+(our library to extract the information from GooglePlay)
 * [Scrape.py](https://github.com/privacyrating/general/blob/master/scrape/Scrape.py)
 (new implementation based on the version by M. Hatamian)
 
