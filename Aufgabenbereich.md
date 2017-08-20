@@ -27,4 +27,4 @@ Simon:<br/>
 Seine Aufgabe ist es, den Webserver aufzusetzen und mit den verarbeiteten Daten zu füllen, auf welchen wir dann per App zugreifen können.
 
 Robert:<br/>
-Robert ist für das [Auslesen](../Scraper) der Daten aus dem Playstore zuständig, welche er in einer [Datenbank](../Database) persistiert und anschließend, sich ähnelnde Apps, mit einem Clustering-Algorithmus in Kategorien [aufteilt](../Clustering). Danach führt er eine [Bewertung](../Scoring) der Beeinflussung der Privatssphäre durch diese Apps durch.
+Robert ist für das [Auslesen](Scraper) der Daten aus dem Playstore zuständig, welche er in einer [Datenbank](Database) persistiert und anschließend, sich ähnelnde Apps, mit einem Clustering-Algorithmus in Kategorien [aufteilt](Clustering). Danach führt er eine [Bewertung](Scoring) der Beeinflussung der Privatssphäre durch diese Apps durch.
