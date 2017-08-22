@@ -40,8 +40,9 @@ Zugang zum Java Code, zur Website mit dem Inhalt und ein Download Link zur App: 
 * [Statusbericht 28.06.2017](Statusbericht-28.06.2017)
 
 <br/>Prokollberichte von den Meetings mit Frau Dr. Serna:
-* [Protkoll Meeting vom 24.05.2017](Protkoll-Meeting-vom-24.05.2017)
-* [Protkoll Meeting vom 21.06.2017](Protkoll-Meeting-vom-21.06.2017)
+* [Protokoll Meeting vom 10.05.2017](Protokoll-Meeting-vom-10.05.2017)
+* [Protokoll Meeting vom 24.05.2017](Protokoll-Meeting-vom-24.05.2017)
+* [Protokoll Meeting vom 21.06.2017](Protokoll-Meeting-vom-21.06.2017)
 
 <br/>Dokumentation und Logbuch:
 * [Log](Log)
