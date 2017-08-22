@@ -16,6 +16,9 @@ Die Aufgabe vom Team "Privacy Ranking" bestand darin, eine Android Applikation z
 * [Scoring](Scoring)
 * [Webservice](Webservice)
 
+<br/>Folien der Abschlusspräsentation: <br/>
+* [Präsentation](https://github.com/privacyrating/general/blob/master/presentation/vortrag.pdf)
+
 <br/>Auflistung der Projektpläne vom Semesterstart bis Ende, was war unser Plan und wie weit hat er sich verändert:<br/>
 
 * [Projektplan Stand 03.05.2017](Projektplan-Stand-03.05.2017)
