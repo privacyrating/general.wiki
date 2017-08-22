@@ -5,14 +5,13 @@ Die Aufgabe vom Team "Privacy Ranking" bestand darin, eine Android Applikation z
 
 #     **Inhaltsverzeichnis**
 
-Hier finden Sie alle Informationen zur Privacy Ranking App. Was war die Aufgabe der Studenten, wie haben Sie es umgesetzt und wie funktioniert die App.
-Zugang zum Java Code, zur Website mit dem Inhalt und ein Download Link zur App: <br/>
+Hier finden Sie alle Informationen zur Privacy Ranking App. Was war die Aufgabe der Studenten, wie haben Sie es umgesetzt und wie funktioniert die App. <br/>
 
 * [Aufgabenbereich](Aufgabenbereich)
 * [App-Beschreibung](App-Beschreibung)
-* [App Programmierung](https://github.com/privacyrating/general/tree/master/App%20programming)
+
+<br/>Download Link zur App: <br/>
 * [Download Privacy Ranking App](https://github.com/privacyrating/general/tree/master/App%20Download)
-* [Privacy Ranking Website](http://privacyranking.cs.hs-rm.de/)
 
 <br/>Hier finden Sie alles zu Server, Daten, Datenbeschaffung und Verarbeitung:<br/>
 
