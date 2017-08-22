@@ -37,5 +37,5 @@ Die Aufgabe vom Team "Privacy Ranking" bestand darin, eine Android Applikation z
 * [Protokoll Meeting vom 24.05.2017](Protokoll-Meeting-vom-24.05.2017)
 * [Protokoll Meeting vom 21.06.2017](Protokoll-Meeting-vom-21.06.2017)
 
-<br/>Dokumentation und Logbuch:
+<br/>Logbuch:
 * [Log](Log)
