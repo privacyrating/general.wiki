@@ -51,5 +51,5 @@ If someone calls this nginx has no coresponding php or html file so he sends it 
 
 # Links
 A good place to check out is the [swagger documentation of the webservice](http://privacyranking.cs.hs-rm.de/)
-where you can check out all the functions and test them.
+where you can check out all the functions and test them. If you want to learn more about Slim be sure to check them out [Slim Guide](https://www.slimframework.com/docs/tutorial/first-app.html)
 
