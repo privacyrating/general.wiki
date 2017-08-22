@@ -21,10 +21,10 @@ Getroffen haben wir uns dazu an folgenden Tagen über einen Zeitraum von einem S
 
 <br/>**Aufgabenverteilung:**<br/>
 George, Rodion und Viktor: <br/>
-Deren Aufgabe bestand darin, die [App](Download Privacy Ranking App) zu entwerfen und diese dann mit Android Studio zu realisieren.
+Deren Aufgabe bestand darin, die [App](https://github.com/privacyrating/general/tree/master/App%20Download) zu entwerfen und diese dann mit Android Studio zu realisieren.
 
 Simon:<br/>
-Seine Aufgabe ist es, den Webserver aufzusetzen und mit den verarbeiteten Daten zu füllen, auf welchen wir dann per App zugreifen können.
+Seine Aufgabe ist es, den [Webserver](Webservice) aufzusetzen und mit den verarbeiteten Daten zu füllen, auf welchen wir dann per App zugreifen können.
 
 Robert:<br/>
 Robert ist für das [Auslesen](Scraper) der Daten aus dem Playstore zuständig, welche er in einer [Datenbank](Database) persistiert und anschließend, sich ähnelnde Apps, mit einem Clustering-Algorithmus in Kategorien [aufteilt](Clustering). Danach führt er eine [Bewertung](Scoring) der Beeinflussung der Privatssphäre durch diese Apps durch.
