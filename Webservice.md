@@ -2,7 +2,7 @@
 
 The task of the webservice is to access the [database](https://github.com/privacyrating/general/wiki/Database) and process the data for use in the "Privacy Ranking" Application.
 
-# Resources
+# Tools
 
 To create the Webservice we used [php](http://php.net/) and the [Slim Framework](https://www.slimframework.com/). To connect us to the outside we used [nginx](https://nginx.org/en/)
 
