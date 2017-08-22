@@ -43,7 +43,7 @@ I'll explain what happens at a call with the example of http://privacyranking.cs
     } catch(PDOException $e) {
           echo '[{"name":'. $e->getMessage() .'}]';
     }
-});
+}); 
 '''
   
 
