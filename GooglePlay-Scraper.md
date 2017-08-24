@@ -4,7 +4,7 @@ You can find our implementation in these files:
 * [ScraPlay.py](https://github.com/privacyrating/general/blob/master/scrape/ScraPlay.py)
 (our library to extract the information from GooglePlay)
 * [Scrape.py](https://github.com/privacyrating/general/blob/master/scrape/Scrape.py)
-(new implementation based on the version by M. Hatamian)
+(new implementation based on the script by M. Hatamian)
 
 To simply get informations from one app, You can send a HTTPS POST request to `https://play.google.com/store/xhr/getdoc?authuser=0` with `ids=[APP_ID], xhr=1` as data where `[APP_ID]` is the ID from the app you want to get.
 
