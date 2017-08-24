@@ -23,9 +23,29 @@ The table `Score` is used to store the values from our webpage described [here](
 
 Counting apps within a custer solved with a stored procedure called `countAppsInCluster` wasn't a good idea. It isn't really performant. Solving this with a view could be much more faster.
 
+In our scripts we use two db users. `putter` who can insert into the database and `getter` who can read. You should change the user passwords.
+
+```
+-- Creating users
+DROP USER 'putter'@'localhost';
+CREATE USER 'putter'@'localhost'
+    IDENTIFIED BY 'total_safety';
+GRANT INSERT ON privacy_ranking.* TO 'putter'@'localhost';
+GRANT UPDATE ON privacy_ranking.* TO 'putter'@'localhost';
+GRANT DELETE ON privacy_ranking.* TO 'putter'@'localhost';
+GRANT SELECT (App_id, Clustering_id, cluster_id) ON App_in_cluster TO putter@localhost;
+GRANT EXECUTE ON FUNCTION countAppsInCluster TO getter@localhost;
+
+DROP USER 'getter'@'localhost';
+CREATE USER 'getter'@'localhost'
+    IDENTIFIED BY 'total_safety';
+GRANT SELECT ON privacy_ranking.* TO 'getter'@'localhost';
+```
+
 Usefull sources:
 * https://dev.mysql.com/doc/refman/5.7/en/mysql-batch-commands.html
 * https://wiki.ubuntuusers.de/MariaDB/
+* https://mariadb.com/kb/en/the-mariadb-library/create-user/
 * https://www.digitalocean.com/community/tutorials/how-to-secure-mysql-and-mariadb-databases-in-a-linux-vps
 * https://mariadb.com/kb/en/mariadb/mysqldump/
 * https://secure.php.net/manual/en/mysqli-stmt.get-result.php
