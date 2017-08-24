@@ -23,7 +23,7 @@ The table `Score` is used to store the values from our webpage described [here](
 
 Counting apps within a custer solved with a stored procedure called `countAppsInCluster` wasn't a good idea. It isn't really performant. Solving this with a view could be much more faster.
 
-In our scripts we use two db users. `putter` who can insert into the database and `getter` who can read. You should change the user passwords.
+In our scripts we use two db users. `putter` who is used to insert into the database and `getter` who can only read by virtue of security. You should change the user passwords.
 
 ```
 -- Creating users
