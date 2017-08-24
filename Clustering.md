@@ -121,3 +121,9 @@ You can find our implementation in these files:
 * [dcbsca3.py](https://github.com/privacyrating/general/blob/master/clustering/dcbsca3.py) (Clustering_id: 8)
 
 (Yes, these three files only differenciate in function `reduce_clusters(X, app_ids, labels)` and could be merged into one file)
+
+# Proof quality of clusters
+
+We developed a small [webpage](http://privacyranking.cs.hs-rm.de/score/) for collecting user based informations of matching apps. The user gets one app and below a combination of three apps that are in the same category as the app on the top and three from random categories. Then the user decides if each app is matching the app above or not.
+
+These values are stored in our database but currently not used.
