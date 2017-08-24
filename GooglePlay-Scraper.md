@@ -19,7 +19,7 @@ def request_app_data(app_id):
     return r
 ```
 
-As a response You get a very unreadable JSON string. To make it more readable for yourself, You can use [this](http://json.parser.online.fr/) JSON parser. You have to remove the first chars `)]}'`. The JSON contains Array which are representing a tree.
+As a response you get a very unreadable JSON string. To make it more readable for yourself, you can use [this](http://json.parser.online.fr/) JSON parser. You have to remove the first chars `)]}'`. The JSON contains arrays which are representing a tree.
 
 Here is a listing of positions of all interesting informations
 * **title**: `[0][2][0][8]`
