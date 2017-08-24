@@ -11,5 +11,5 @@ You can find an explaination of this algorithm here:
 * [score_old.pdf](https://github.com/privacyrating/general/blob/master/permissions/score_old.pdf) - old algorithm
 
 And our implementation here:
-* [score.py](https://github.com/privacyrating/general/blob/master/permissions/score.pdf) - newer algorithm
-* [score_old.py](https://github.com/privacyrating/general/blob/master/permissions/score_old.pdf) - old algorithm
+* [score.py](https://github.com/privacyrating/general/blob/master/permissions/score.py) - newer algorithm
+* [score_old.py](https://github.com/privacyrating/general/blob/master/permissions/score_old.py) - old algorithm
