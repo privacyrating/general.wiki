@@ -55,7 +55,7 @@ In the beginning we tried to cluster a [dataset](http://scikit-learn.org/stable/
 
 As you can see, we have a strange behavior between document loss and number of cluster. We expected to see, that if the document loss lows down, the number of clusters would rise up. In real the opposite happened.
 
-In fact, that max-df doesn't result big deviation, we taked a good looking value for it and combined min-df and epsilon in the next step.   
+In fact, that max-df doesn't result in big deviation, we took a good looking value for it and combined min-df and epsilon in the next step.   
 ![df_eps_1_cosin](https://github.com/privacyrating/general/blob/master/presentation/img/df_eps_1_cosin.png)
 ![df_eps_1_cosin_nofc](https://github.com/privacyrating/general/blob/master/presentation/img/df_eps_1_cosin_nofc.png)
 
@@ -78,7 +78,7 @@ At the end we decided to use this values for our clustering:
 * min-samples: 30
 * features: 1500
 
-We now have 42 clusters but a document lost of more than 50% and a too big cluster.
+We now have 42 clusters but a document loss of more than 50% and a too big cluster.
 
 # Combining algorithms
 
@@ -113,20 +113,20 @@ To split up too large clusters we tried to use the [hierarchical extension](http
 
 We wrote our own algorithm similar to the idea behind HDBSCAN, combining DBSCAN and KNeighbors and called it **D**ensity- and **C**lassified-**B**ased **S**patial **C**lustering of **A**pplications. We used DBSCAN again on big cluster with a smaller epsilon and added the new clusters back to the others. The new noise got assigned by KNeighbors back to all clusters.
 
-We was not satisfied with the results, because at every iteration we splattered the noise (we call it garbage) all over the clusters.
+We were not satisfied with the results, because at every iteration we splattered the noise (we call it garbage) all over the clusters.
 
 You can find our implementation in these files:
 * [dcbsca.py](https://github.com/privacyrating/general/blob/master/clustering/dcbsca.py) (Clustering_id: 6)
 * [dcbsca2.py](https://github.com/privacyrating/general/blob/master/clustering/dcbsca2.py) (Clustering_id: 7)
 * [dcbsca3.py](https://github.com/privacyrating/general/blob/master/clustering/dcbsca3.py) (Clustering_id: 8)
 
-(Yes, these three files only differenciate in function `reduce_clusters(X, app_ids, labels)` and could be merged into one file)
+(Yes, these three files only differ in function `reduce_clusters(X, app_ids, labels)` and could be merged into one file)
 
 # Proofing quality of clusters
 
 We developed a small [webpage](http://privacyranking.cs.hs-rm.de/score/) for collecting user based informations of matching apps. The user gets one app and below a combination of three apps that are in the same category as the app on the top and three from random categories. Then the user decides if each app is matching the app above or not.
 
-These values are stored in our [database](Database) but currently not used.
+These values are stored in our [database](Database) but are currently not used.
 
 You can find our implementation in these files:
 * [index.php](https://github.com/privacyrating/general/blob/master/clustering/webpage/index.php)
